@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,customer_segment,region,product_id,category,product_name,quantity,unit_price,discount
+1001,2026-01-03,C001,Consumer,South,P101,Beverages,Cold Brew Pack,3,18.00,0.05
+1002,2026-01-03,C002,Corporate,West,P104,Snacks,Protein Bar Box,5,24.00,0.10
+1003,2026-01-04,C003,Consumer,East,P102,Beverages,Green Tea Case,2,21.50,0.00
+1004,2026-01-05,C004,Small Business,Midwest,P201,Home Office,Desk Organizer,4,16.75,0.08
+1005,2026-01-05,C001,Consumer,South,P301,Technology,USB-C Hub,1,44.99,0.00
+1006,2026-01-06,C005,Corporate,East,P104,Snacks,Protein Bar Box,8,24.00,0.12
+1007,2026-01-06,C006,Consumer,West,P302,Technology,Wireless Mouse,2,29.95,0.05
+1008,2026-01-07,C002,Corporate,West,P101,Beverages,Cold Brew Pack,6,18.00,0.00
+1009,2026-01-08,C007,Small Business,South,P201,Home Office,Desk Organizer,3,16.75,0.05
+1010,2026-01-09,C008,Consumer,Midwest,P102,Beverages,Green Tea Case,5,21.50,0.10
+1011,2026-01-09,C004,Small Business,Midwest,P302,Technology,Wireless Mouse,3,29.95,0.00
+1012,2026-01-10,C009,Corporate,South,P301,Technology,USB-C Hub,4,44.99,0.15
